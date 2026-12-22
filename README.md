@@ -8,7 +8,7 @@
 
 I build web applications from data models and APIs to user interfaces and production diagnostics. Developing software professionally since 2017, I combine hands-on implementation with architectural decisions, code review and responsibility for delivery.
 
-Code is now read by humans and AI agents alike, and it must be clear to both. That is why I value Clean Code, readable architecture, meaningful tests and living documentation: they make systems easy to understand, maintain and evolve, for people and for AI.
+Code is now read by humans and AI agents alike, and it must be clear to both. That is why I value Clean Code, Readable Architecture, Meaningful Tests and Living Documentation: they make systems easy to understand, maintain and evolve, for people and for AI.
 
 **[Explore my work](https://victorcorcos.pages.dev/en/work/)** · [Services](https://victorcorcos.pages.dev/en/services/) · [Email](mailto:victorcorcos.labs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/victorcorcos) · [WhatsApp](https://wa.me/5571997053401)
 
@@ -18,7 +18,7 @@ Code is now read by humans and AI agents alike, and it must be clear to both. Th
 - **Full stack leadership:** I served as the main technical lead while contributing directly to backend, frontend and automated tests, overseeing technical decisions, quality and deadlines.
 - **Integration and diagnostics:** I took full technical responsibility for an API integration backend and built its diagnostic interface, from understanding contracts to implementation and verification.
 - **Engineering knowledge:** I created three published Ruby gems and delivered talks on Clean Code and BDD at UFBA. I work directly with international teams and clients in English.
-- **AI-assisted engineering:** early adopter of AI-assisted development, using Aider before Claude Code, Codex and OpenCode existed. At Oxeanbits, I contribute to AI enablement by writing guidelines and training engineers on MCP, context engineering, harness engineering, living documentation, ADRs and architecture fitness functions. I also built a [personal development harness](https://victorcorcos.pages.dev/en/work/ai-harness/) combining repository context, reusable skills and verification workflows, with human review of generated changes.
+- **AI-assisted engineering:** early adopter of AI-assisted development, using Aider before Claude Code, Codex and OpenCode existed. At Oxeanbits, I contribute to AI enablement by writing guidelines and training engineers on MCP, Context Engineering, Harness Engineering, Living Documentation, ADRs and Architecture Fitness Functions. I also built a [personal development harness](https://victorcorcos.pages.dev/en/work/ai-harness/) combining repository context, reusable skills and verification workflows, with human review of generated changes.
 
 ## Explore my engineering work
 
