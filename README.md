@@ -48,8 +48,8 @@ Computer Science graduate from **UFBA**, with an exchange year at **SUNY Plattsb
 For senior full stack development, hands-on technical leadership, consulting or developer training, **[let’s talk](mailto:victorcorcos.labs@gmail.com)**.
 
 <p>
-  <img src="./assets/github-stats-4d37fdd0921e6d6f.svg" width="467" alt="Victor's GitHub stats">
-  <img src="./assets/top-languages-7df47246c558a685.svg" width="300" alt="Most used languages">
+  <img src="./assets/github-stats-730dba8e60dc24f6.svg" width="467" alt="Victor's GitHub stats">
+  <img src="./assets/top-languages-170e5861fafbf4a1.svg" width="300" alt="Most used languages">
 </p>
 
 <details>
